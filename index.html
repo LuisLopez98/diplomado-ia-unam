@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diplomado en IA | FI UNAM</title>
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+    <section class="hero hero-unam is-medium">
+        <div class="hero-body">
+            <div class="container">
+                <div class="columns is-vcentered">
+                    <div class="column is-8">
+                        <p class="is-uppercase is-size-7 has-text-weight-bold has-text-warning mb-2" style="letter-spacing: 1px;">
+                            <i class="fas fa-university mr-1"></i> Facultad de Ingeniería - UNAM
+                        </p>
+                        <h1 class="title is-1 title-unam mb-3">
+                            Diplomado en Inteligencia Artificial y Ciencia de Datos
+                        </h1>
+                        <h2 class="subtitle is-4 subtitle-unam">
+                            Aplicadas a la Ingeniería
+                        </h2>
+                        <div class="buttons mt-4">
+                            <span class="button is-white is-outlined is-rounded">
+                                <i class="fas fa-clock mr-2"></i> 240 Horas
+                            </span>
+                            <span class="button is-warning is-rounded has-text-weight-bold has-text-dark" style="border: none;">
+                                <i class="fas fa-graduation-cap mr-2"></i> Opción a Titulación
+                            </span>
+                        </div>
+                    </div>
+                    <div class="column is-4 has-text-centered is-hidden-mobile">
+                        <i class="fas fa-network-wired fa-5x" style="color: rgba(255,255,255,0.15);"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="columns">
+                
+                <div class="column is-8">
+                    
+                    <div class="content-card">
+                        <h3 class="section-header"><i class="fas fa-bullseye mr-2"></i> Objetivo General</h3>
+                        <div class="content">
+                            <p>
+                                Capacitar a estudiantes y profesionales de la ingeniería en el dominio de la Inteligencia Artificial, 
+                                proporcionando conocimientos teóricos y prácticos sobre algoritmos avanzados, aprendizaje automático 
+                                y modelos de lenguaje grandes (LLMs).
+                            </p>
+                            <div class="notification is-info is-light mt-4">
+                                <i class="fas fa-info-circle mr-2"></i> <strong>Enfoque Práctico:</strong> 
+                                El diplomado busca desarrollar habilidades críticas para diseñar, implementar y optimizar soluciones 
+                                de IA aplicables eficazmente a problemas reales de la industria.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-card" id="temario">
+                        <h3 class="section-header"><i class="fas fa-list-ol mr-2"></i> Estructura Académica</h3>
+                        
+                        <div class="accordion-item">
+                            <div class="accordion-header" onclick="toggleAccordion(1)">
+                                <span><strong class="has-text-weight-bold">Módulo 1:</strong> Python para manejo de datos (25 h)</span>
+                                <i class="fas fa-chevron-down is-size-7"></i>
+                            </div>
+                            <div class="accordion-content" id="content-1">
+                                <ul class="mt-0 ml-4">
+                                    <li>Programación práctica en Python.</li>
+                                    <li>Estructuras de datos (listas, diccionarios) y POO.</li>
+                                    <li>Librerías: Pandas, NumPy, Matplotlib y Seaborn.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <div class="accordion-header" onclick="toggleAccordion(2)">
+                                <span><strong class="has-text-weight-bold">Módulo 2:</strong> Introducción a la Inteligencia Artificial (25 h)</span>
+                                <i class="fas fa-chevron-down is-size-7"></i>
+                            </div>
+                            <div class="accordion-content" id="content-2">
+                                <ul class="mt-0 ml-4">
+                                    <li>Panorama general y clasificación de la IA.</li>
+                                    <li>Agentes Inteligentes y entornos.</li>
+                                    <li>Ciclo de vida de un proyecto de IA.</li>
+                                    <li>Aspectos éticos, sociales y legales.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <div class="accordion-header" onclick="toggleAccordion(3)">
+                                <span><strong class="has-text-weight-bold">Módulo 3:</strong> Aprendizaje Automático / ML (60 h)</span>
+                                <i class="fas fa-chevron-down is-size-7"></i>
+                            </div>
+                            <div class="accordion-content" id="content-3">
+                                <ul class="mt-0 ml-4">
+                                    <li>Aprendizaje Supervisado (Regresión, Clasificación).</li>
+                                    <li>Aprendizaje No Supervisado (Clustering).</li>
+                                    <li>Uso de scikit-learn y métricas de evaluación.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                         <div class="accordion-item">
+                            <div class="accordion-header" onclick="toggleAccordion(4)">
+                                <span><strong class="has-text-weight-bold">Módulo 4:</strong> Deep Learning (40 h)</span>
+                                <i class="fas fa-chevron-down is-size-7"></i>
+                            </div>
+                            <div class="accordion-content" id="content-4">
+                                <ul class="mt-0 ml-4">
+                                    <li>Fundamentos de Redes Neuronales.</li>
+                                    <li>TensorFlow y PyTorch.</li>
+                                    <li>Redes Convolucionales (CNNs) y Recurrentes (RNNs).</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <div class="accordion-header" onclick="toggleAccordion(5)">
+                                <span><strong class="has-text-weight-bold">Módulo 5:</strong> Modelos de Lenguaje Grandes (LLMs) (40 h)</span>
+                                <i class="fas fa-chevron-down is-size-7"></i>
+                            </div>
+                            <div class="accordion-content" id="content-5">
+                                <ul class="mt-0 ml-4">
+                                    <li>Introducción a GPT y Transformers.</li>
+                                    <li>Fine-tuning y RAG.</li>
+                                    <li>Ingeniería de Prompts.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                         <div class="accordion-item">
+                            <div class="accordion-header" onclick="toggleAccordion(6)">
+                                <span><strong class="has-text-weight-bold">Módulo 6:</strong> Agentes de IA (30 h)</span>
+                                <i class="fas fa-chevron-down is-size-7"></i>
+                            </div>
+                            <div class="accordion-content" id="content-6">
+                                <ul class="mt-0 ml-4">
+                                    <li>Agentes reactivos y autónomos.</li>
+                                    <li>Integración con APIs (OpenAI, DeepSeek).</li>
+                                    <li>Sistemas multi-agente.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <div class="accordion-header" onclick="toggleAccordion(7)">
+                                <span><strong class="has-text-weight-bold">Módulo 7:</strong> Proyecto Final (20 h)</span>
+                                <i class="fas fa-chevron-down is-size-7"></i>
+                            </div>
+                            <div class="accordion-content" id="content-7">
+                                <p>Desarrollo y presentación de una solución a un problema real de ingeniería.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                    
+                    <div class="content-card">
+                        <h3 class="section-header"><i class="fas fa-chalkboard-teacher mr-2"></i> Instructores</h3>
+                        <div class="columns is-multiline is-mobile is-centered">
+                            
+                            <div class="column is-6-mobile is-3-tablet">
+                                <div class="instructor-card">
+                                    <div class="avatar-wrapper">
+                                        <img src="./assets/img/Ing Kevin Axel Romero Hernández.jpg" alt="Ing. Kevin Axel Romero">
+                                    </div>
+                                    <p class="is-size-6 has-text-weight-bold mb-0">Ing. Kevin Axel Romero</p>
+                                </div>
+                            </div>
+                            
+                            <div class="column is-6-mobile is-3-tablet">
+                                <div class="instructor-card">
+                                    <div class="avatar-wrapper">
+                                        <img src="./assets/img/Dra Cinthia Rodríguez Maya.jpg" alt="Dra. Cinthia Rodríguez">
+                                    </div>
+                                    <p class="is-size-6 has-text-weight-bold mb-0">Dra. Cinthia Rodríguez</p>
+                                </div>
+                            </div>
+
+                            <div class="column is-6-mobile is-3-tablet">
+                                <div class="instructor-card">
+                                    <div class="avatar-wrapper">
+                                        <img src="./assets/img/Lic José Rodrigo Moreno López.jpeg" alt="Lic. José Rodrigo Moreno">
+                                    </div>
+                                    <p class="is-size-6 has-text-weight-bold mb-0">Lic. José Rodrigo Moreno</p>
+                                </div>
+                            </div>
+
+                            <div class="column is-6-mobile is-3-tablet">
+                                <div class="instructor-card">
+                                    <div class="avatar-wrapper">
+                                        <img src="./assets/img/Ing Eduardo Resendiz Álvarez.jpg" alt="Ing. Eduardo Resendiz">
+                                    </div>
+                                    <p class="is-size-6 has-text-weight-bold mb-0">Ing. Eduardo Resendiz</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="column is-4">
+                    <div class="sticky-sidebar">
+                        
+                        <div class="price-card mb-5">
+                            <div class="card-content">
+                                <p class="subtitle is-7 is-uppercase has-text-grey has-text-weight-bold mb-1">Comunidad UNAM</p>
+                                <p class="price-tag mb-1">$20,000 MXN</p>
+                                <p class="is-size-7 has-text-grey mb-4">Público General: $40,000 MXN</p>
+                                
+                                <button onclick="openModal('modal-registro')" class="button btn-unam is-fullwidth is-medium mb-3 shadow-lg">
+                                    ¡Inscribirme Ahora!
+                                </button>
+                                
+                                <hr class="my-3">
+                                <ul class="is-size-7">
+                                    <li class="mb-2"><i class="fas fa-calendar-alt has-text-warning mr-2"></i> <strong>Inicio:</strong> Por confirmar</li>
+                                    <li class="mb-2"><i class="fas fa-clock has-text-warning mr-2"></i> <strong>Horario:</strong> Viernes y Sábados</li>
+                                    <li class="mb-2"><i class="fas fa-map-marker-alt has-text-warning mr-2"></i> <strong>Sede:</strong> Facultad de Ingeniería</li>
+                                    <li class="mb-2"><i class="fas fa-envelope has-text-warning mr-2"></i> <strong>Contacto:</strong> <a href="mailto:jose.camachoe@ingenieria.unam.edu" style="color: inherit; text-decoration: underline;">jose.camachoe@ingenieria.unam.edu</a></li>
+                                </ul>
+                                <p class="help has-text-centered mt-3 has-text-grey-light">Facilidades de pago disponibles</p>
+                            </div>
+                        </div>
+
+                        <div class="box has-background-white" style="border: 1px solid #eee;">
+                            <h4 class="title is-6 mb-3">Material Informativo</h4>
+                            <button onclick="openModal('modal-temario')" class="button is-small is-fullwidth is-light is-link mb-2">
+                                <i class="fas fa-file-pdf mr-2"></i> Ver Temario Completo
+                            </button>
+                            <button onclick="openModal('modal-flyer')" class="button is-small is-fullwidth is-light is-link">
+                                <i class="fas fa-image mr-2"></i> Ver Flyer Oficial
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="modal" id="modal-temario">
+        <div class="modal-background" onclick="closeModal('modal-temario')"></div>
+        <div class="modal-content" style="width: 80%; max-width: 900px;">
+            <div class="box">
+                <div class="is-flex is-justify-content-between is-align-items-center mb-3">
+                    <h3 class="title is-5 mb-0" style="color: var(--unam-blue);">Temario Detallado</h3>
+                    <a href="./assets/docs/Temario_Diplomado_AI.pdf" download="Temario_Diplomado_AI.pdf" class="button is-small is-warning has-text-weight-bold">
+                        <i class="fas fa-download mr-1"></i> Descargar PDF
+                    </a>
+                </div>
+                <div class="image">
+                    <iframe src="./assets/docs/Temario_Diplomado_AI.pdf" width="100%" height="600px" style="border: none; border-radius: 4px; background: #eee;"></iframe>
+                </div>
+            </div>
+        </div>
+        <button class="modal-close is-large" aria-label="close" onclick="closeModal('modal-temario')"></button>
+    </div>
+
+    <div class="modal" id="modal-flyer">
+        <div class="modal-background" onclick="closeModal('modal-flyer')"></div>
+        <div class="modal-content" style="max-width: 550px;">
+            <div class="box p-2 has-text-centered" style="position: relative;">
+                <a href="./assets/img/Poster.png" download="Poster_Diplomado_UNAM.png" class="button is-small is-warning has-text-weight-bold" style="position: absolute; top: 15px; right: 15px; z-index: 10;">
+                    <i class="fas fa-download mr-1"></i> Descargar
+                </a>
+                <img src="./assets/img/Poster.png" alt="Flyer Oficial del Diplomado" style="border-radius: 6px; width: 100%; max-height: 85vh; object-fit: contain; display: block; background: #f0f0f0;">
+            </div>
+        </div>
+        <button class="modal-close is-large" aria-label="close" onclick="closeModal('modal-flyer')"></button>
+    </div>
+
+    <div class="modal" id="modal-registro"></div>
+
+    <footer class="footer has-background-dark has-text-white mt-6">
+        <div class="content has-text-centered">
+            <p class="is-size-5 mb-1 has-text-weight-bold">Facultad de Ingeniería, UNAM</p>
+            <p class="is-size-6 mb-4">División de Ingeniería Eléctrica | Departamento de Computación</p>
+            <p class="is-size-7 has-text-grey-light">
+                Hecho con <i class="fas fa-bolt has-text-warning"></i> para la Coordinación de Diplomados.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Cargar dinámicamente el formulario de registro
+        fetch('./assets/components/modal-registro.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('modal-registro').innerHTML = data;
+            })
+            .catch(error => console.error('Error cargando el formulario:', error));
+
+        // Acordeón
+        function toggleAccordion(id) {
+            const content = document.getElementById('content-' + id);
+            const header = content.previousElementSibling;
+            
+            content.classList.toggle('is-active');
+            header.classList.toggle('is-active');
+            
+            const icon = header.querySelector('.fa-chevron-down, .fa-chevron-up');
+            if (content.classList.contains('is-active')) {
+                icon.classList.remove('fa-chevron-down');
+                icon.classList.add('fa-chevron-up');
+            } else {
+                icon.classList.remove('fa-chevron-up');
+                icon.classList.add('fa-chevron-down');
+            }
+        }
+
+        // Modals
+        function openModal(id) {
+            const modal = document.getElementById(id);
+            if(modal) {
+                modal.classList.add('is-active');
+                document.documentElement.classList.add('is-clipped'); 
+            }
+        }
+
+        function closeModal(id) {
+            const modal = document.getElementById(id);
+            if(modal) {
+                modal.classList.remove('is-active');
+                document.documentElement.classList.remove('is-clipped'); 
+            }
+        }
+    </script>
+</body>
+</html>
